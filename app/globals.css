@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mist: #eaf2ef;
+  --color-pond: #cfe2dc;
+  --color-ink: #103b32;
+  --color-leaf: #25694b;
+  --color-marigold: #ebaa16;
+
+  --font-display: var(--font-bricolage), system-ui, sans-serif;
+  --font-sans: var(--font-plex), system-ui, sans-serif;
+}
+
+html {
+  background: var(--color-mist);
+  color: var(--color-ink);
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem; /* keeps section titles clear of the sticky navbar */
+}
+
+body {
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-marigold);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
