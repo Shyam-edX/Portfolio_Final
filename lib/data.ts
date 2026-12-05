@@ -65,7 +65,7 @@ export const projects: Project[] = [
       "A website where visitors can browse villas, view their details and book a stay.",
     tags: ["Python", "Django", "SQL"],
     image: "/projects/villa-agency.png",
-    demo: "https://templatemo.com/live/templatemo_591_villa_agency", // TODO: add your live demo link
+    demo: "", // TODO: add your live demo link
     github: "https://github.com/Shyam-edX", // TODO: replace with the repo link
   },
   {
