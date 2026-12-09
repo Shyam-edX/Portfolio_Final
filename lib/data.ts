@@ -5,7 +5,7 @@ export const profile = {
   intro:
     "I'm a Python Full Stack Developer passionate about building responsive, scalable, and user-friendly web applications using Django, React, Next.js, and modern web technologies.",
   // Put your PDF in the /public folder with exactly this file name
-  resume: "/Shyam_Sreedher_K_Resume.pdf",
+  resume: "Shyam_Sreedher_K_Resume.pdf",
 };
 
 export const navLinks = [
