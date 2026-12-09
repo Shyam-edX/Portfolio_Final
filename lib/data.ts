@@ -4,7 +4,7 @@ export const profile = {
   email: "shyamsreedher1@gmail.com",
   intro:
     "I'm a Python Full Stack Developer passionate about building responsive, scalable, and user-friendly web applications using Django, React, Next.js, and modern web technologies.",
-  // Put your PDF in the /public folder with exactly this file name
+
   resume: "Shyam_Sreedher_K_Resume.pdf",
 };
 
@@ -36,12 +36,12 @@ export const aboutItems = [
 ];
 
 export type SkillName =
-  | "Python" | "Django" | "FastAPI" | "REST API" | "SQL"
+  | "Python" | "Django" | "FastAPI" | "REST API" | "SQL" | "PostgreSQL"
   | "React" | "Next.js" | "JavaScript" | "TypeScript" | "HTML" | "CSS" | "Bootstrap" | "Tailwind CSS"
   | "Git" | "GitHub" | "Vercel" | "VS Code";
 
 export const skillGroups: { title: string; items: SkillName[] }[] = [
-  { title: "Backend", items: ["Python", "Django", "FastAPI", "REST API", "SQL"] },
+  { title: "Backend", items: ["Python", "Django", "FastAPI", "REST API", "SQL", "PostgreSQL"] },
   {
     title: "Frontend",
     items: ["React", "Next.js", "JavaScript", "TypeScript", "HTML", "CSS", "Bootstrap", "Tailwind CSS"],
@@ -53,9 +53,9 @@ export type Project = {
   title: string;
   description: string;
   tags: string[];
-  image: string; // screenshot in /public/projects
-  demo: string; // live demo URL; leave "" until it's deployed
-  github: string; // repository URL
+  image: string;
+  demo: string;
+  github: string;
 };
 
 export const projects: Project[] = [
@@ -65,8 +65,8 @@ export const projects: Project[] = [
       "A website where visitors can browse villas, view their details and book a stay.",
     tags: ["Python", "Django", "SQL"],
     image: "/projects/villa-agency.png",
-    demo: "", // TODO: add your live demo link
-    github: "https://github.com/Shyam-edX", // TODO: replace with the repo link
+    demo: "",
+    github: "https://github.com/Shyam-edX",
   },
   {
     title: "MediPro",
@@ -74,8 +74,8 @@ export const projects: Project[] = [
       "A hospital website where patients and doctors interact, hold consultations and book appointments.",
     tags: ["Python", "Django"],
     image: "/projects/medipro.png",
-    demo: "", // TODO: add your live demo link
-    github: "https://github.com/Shyam-edX", // TODO: replace with the repo link
+    demo: "",
+    github: "https://github.com/Shyam-edX",
   },
   {
     title: "Product Management Website",
@@ -83,8 +83,8 @@ export const projects: Project[] = [
       "A web app for adding, viewing and organising products, built with a modern Next.js stack.",
     tags: ["Next.js", "TypeScript", "Tailwind CSS"],
     image: "/projects/product-management.png",
-    demo: "", // TODO: add your live demo link
-    github: "https://github.com/Shyam-edX", // TODO: replace with the repo link
+    demo: "",
+    github: "https://github.com/Shyam-edX",
   },
 ];
 

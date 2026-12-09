@@ -3,6 +3,7 @@ import {
   SiBootstrap, SiCss, SiDjango, SiFastapi, SiGit, SiGithub, SiHtml5, SiJavascript,
   SiNextdotjs, SiPython, SiReact, SiTailwindcss, SiTypescript, SiVercel,
 } from "react-icons/si";
+import { BiLogoPostgresql } from "react-icons/bi";
 import { FaDatabase } from "react-icons/fa6";
 import { TbApi } from "react-icons/tb";
 import { VscVscode } from "react-icons/vsc";
@@ -14,6 +15,7 @@ const icons: Record<SkillName, IconType> = {
   FastAPI: SiFastapi,
   "REST API": TbApi,
   SQL: FaDatabase,
+  "PostgreSQL" : BiLogoPostgresql,
   React: SiReact,
   "Next.js": SiNextdotjs,
   JavaScript: SiJavascript,
